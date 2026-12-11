@@ -95,6 +95,12 @@ Install: download `UsageRings-v*-macOS.zip` from [Releases](../../releases/lates
 
 Build: `zsh scripts/package.sh` (needs Xcode 16+). Tests: `swift test` — the core logic also builds and tests on Linux.
 
+## How I built this · 开发过程
+
+I wanted to see my AI subscription usage at a glance. I used AI coding tools to implement the widget and tried it myself before sharing it.
+
+我想一眼看到各个 AI 订阅的用量，于是用 AI 编程工具把这个小组件做出来，自己试用后再分享。
+
 ## 致谢
 
 各家用量接口的地址和格式参考了 [CodexBar](https://github.com/steipete/CodexBar)（MIT）的文档和实现。本项目没有包含 CodexBar 的代码。
